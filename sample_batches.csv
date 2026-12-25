@@ -1,0 +1,5 @@
+batch_id,product,inspected,rejected
+DEMO-001,Product A,100,4
+DEMO-002,Product B,80,2
+DEMO-003,Product A,50,1
+DEMO-004,Product B,120,6
