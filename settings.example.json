@@ -1,0 +1,22 @@
+{
+  "ftp_paths": ["/measurements", "/batch-yield", "/defect-yield", "/combined-yield"],
+  "measurement_skip_rows": 2,
+  "chip_ids": ["D1", "D2", "D3", "D4"],
+  "readings_per_chip": 3,
+  "display_chips": ["D1", "D4"],
+  "gap_lower": 100,
+  "gap_upper": 800,
+  "gap_scale": 10,
+  "target_type": "DEMO",
+  "expected_station": "DEMO-STATION",
+  "primary_defect": "D01",
+  "secondary_defect": "D02",
+  "defect_batch_column": 0,
+  "defect_station_column": 1,
+  "defect_chip_column": 2,
+  "defect_code_column": 3,
+  "primary_threshold": 3,
+  "relaxed_threshold": 8,
+  "pn_threshold": 4,
+  "detail_columns": ["Detail A", "Detail B"]
+}
